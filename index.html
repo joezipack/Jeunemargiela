@@ -7,9 +7,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <img  src="tag_jeune_margiela-removebg-preview.png" alt="Jeune Margiela">
-  </header>
+  <header><img src="tag_jeune_margiela-removebg-preview.png" alt="Jeune Margiela"></header>
 
   <main id="home"></main>
 
@@ -20,25 +18,38 @@
 
   <div id="lb"><img alt=""></div>
 
-  <!-- Admin : ouvre le site avec #admin à la fin de l'adresse -->
+  <!-- Admin : ajoute #admin à la fin de l'adresse du site pour afficher ce bouton -->
   <button class="t" id="adm">admin</button>
   <div id="panel">
-    <h3>Ajouter</h3>
-    <label>Dossier</label><select id="fo"></select>
-    <label>Type</label>
-    <select id="ty">
-      <option value="photo">Photo</option>
-      <option value="video">Vidéo</option>
-      <option value="link">Lien</option>
-    </select>
-    <label>Titre (facultatif)</label><input id="ti">
-    <div id="fw"><label>Fichier (plusieurs possibles)</label><input id="fi" type="file" multiple accept="image/*,video/*"></div>
-    <label id="ul">Ou URL</label><input id="ur" placeholder="https://…">
-    <p><button class="t" id="go">Ajouter</button></p>
+    <!-- connexion -->
+    <div id="login">
+      <h3>Connexion</h3>
+      <label>Email</label><input id="em" type="email" autocomplete="username">
+      <label>Mot de passe</label><input id="pw" type="password" autocomplete="current-password">
+      <p><button class="t" id="in">Se connecter</button></p>
+    </div>
+    <!-- ajout -->
+    <div id="add">
+      <h3>Ajouter</h3>
+      <label>Dossier</label><select id="fo"></select>
+      <label>Type</label>
+      <select id="ty">
+        <option value="photo">Photo</option>
+        <option value="video">Vidéo</option>
+        <option value="link">Lien</option>
+      </select>
+      <label>Titre (facultatif)</label><input id="ti">
+      <div id="fw"><label>Fichier (plusieurs possibles)</label><input id="fi" type="file" multiple accept="image/*,video/*"></div>
+      <label id="ul">Ou URL (https://…, YouTube ok)</label><input id="ur" placeholder="https://…">
+      <p><button class="t" id="go">Ajouter</button></p>
+      <button class="out" id="out">se déconnecter</button>
+    </div>
     <div id="msg"></div>
   </div>
 
   <footer>JEUNE MARGIELA</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
