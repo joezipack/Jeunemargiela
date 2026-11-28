@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jeune Margiela</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img  src="tag_jeune_margiela-removebg-preview.png" alt="Jeune Margiela">
+  </header>
+
+  <main id="home"></main>
+
+  <section id="win">
+    <div class="bar"><h2 id="wt"></h2><button class="t" id="back">← retour</button></div>
+    <div id="gr" class="grid"></div>
+  </section>
+
+  <div id="lb"><img alt=""></div>
+
+  <!-- Admin : ouvre le site avec #admin à la fin de l'adresse -->
+  <button class="t" id="adm">admin</button>
+  <div id="panel">
+    <h3>Ajouter</h3>
+    <label>Dossier</label><select id="fo"></select>
+    <label>Type</label>
+    <select id="ty">
+      <option value="photo">Photo</option>
+      <option value="video">Vidéo</option>
+      <option value="link">Lien</option>
+    </select>
+    <label>Titre (facultatif)</label><input id="ti">
+    <div id="fw"><label>Fichier (plusieurs possibles)</label><input id="fi" type="file" multiple accept="image/*,video/*"></div>
+    <label id="ul">Ou URL</label><input id="ur" placeholder="https://…">
+    <p><button class="t" id="go">Ajouter</button></p>
+    <div id="msg"></div>
+  </div>
+
+  <footer>JEUNE MARGIELA</footer>
+  <script src="script.js"></script>
+</body>
+</html>
